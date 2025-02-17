@@ -9,3 +9,6 @@ Class 3:
 Presented our document to the TA
 Continued working on sections that were unfinished.
 
+Class 4:
+Outlined objectives to achieve by the end of the week.
+Began creating UML Class diagram and Use Case diagram.
