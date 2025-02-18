@@ -1,17 +1,22 @@
-Class 1:
+Meeting 1:
 Met our group.
 Discussed what languages and format we wanted to use for our web application.
+- Django
+- Python
+- SQL
 Discussed team roles and started reviewing what content we would need to create the SRS document.
 
-Class 2:
-Began working on the main writing of the document.
-Worked on the sections we chose to do and once those were completed, we helped bigger sections.
+Meeting 2:
+Began working on the main writing of the SRS document.
+Individuals worked on sections we chose to do.
+Once those were completed, we collaborated on bigger sections.
 
-Class 3:
-Presented our document to the TA.
+Meeting 3:
+Presented SRS to the TA.
 Continued working on SRS document sections that were unfinished.
-Created our readme file and wiki in the github. 
+Created our readme file and wiki in the github.
+Members added their information to the readMe.
 
-Class 4:
+Meeting 4:
 Outlined objectives to achieve by the end of the week.
 Began creating UML Class diagram and Use Case diagram.
