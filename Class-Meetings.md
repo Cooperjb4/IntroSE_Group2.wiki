@@ -1,22 +1,27 @@
 Meeting 1:
-Met our group.
-Discussed what languages and format we wanted to use for our web application.
-- Django
-- Python
-- SQL
-Discussed team roles and started reviewing what content we would need to create the SRS document.
+* Met our group.
+* Discussed what languages and format we wanted to use for our web application.
+  * Django
+  * Python
+  * SQL
+* Created a github repository for the project, and added all team members.
+* Created a group chat to maintain communication outside of meetings.
+* Discussed team roles and started reviewing what content we would need to create the SRS document.
 
 Meeting 2:
-Began working on the main writing of the SRS document.
-Individuals worked on sections we chose to do.
-Once those were completed, we collaborated on bigger sections.
+* Began working on the main writing of the SRS document.
+  * Individuals worked on sections we chose to do.
+  * Once those were completed, we collaborated on bigger sections.
+* SRS was completed. 
+* Members were tasked with reviewing SRS and making necessary changes before the next meeting.
 
 Meeting 3:
-Presented SRS to the TA.
-Continued working on SRS document sections that were unfinished.
-Created our readme file and wiki in the github.
-Members added their information to the readMe.
+* Presented SRS to the TA.
+  * Continued working on SRS document sections based upon recomendations from the TA.
+* Created our readme file and wiki in the github.
+  * Information added to the readme includes a description, objective, features, and information about the dev team members.
 
 Meeting 4:
-Outlined objectives to achieve by the end of the week.
-Began creating UML Class diagram and Use Case diagram.
+* Outlined objectives to achieve by the end of the week.
+* Began creating UML Class diagram and Use Case diagram(s).
+* Finished user stories.
