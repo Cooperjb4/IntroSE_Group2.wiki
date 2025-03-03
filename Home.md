@@ -1,6 +1,6 @@
 Welcome to the IntroSE_Group2 wiki!
 
-[[Class Meetings]]
+[[Meeting Minutes]]
 
 
 [[User Stories]]
