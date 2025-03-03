@@ -30,3 +30,8 @@ Meeting 5:
 * TA covered GitHub basics after learning we weren't taught them in Methods.
 * Created GitHub milestones for Sprint 1 & 2
 * Assigned User Stories to members to create Activity, Sequence, and State diagrams.
+
+Meeting 6:
+* Continued working on diagrams for user stories.
+* Reviewing/Revising diagrams that have been created thus far.
+
