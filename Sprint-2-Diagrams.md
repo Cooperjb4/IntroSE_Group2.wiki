@@ -12,7 +12,7 @@
 ## Activity Diagram
 ![Activity diagram example](https://github.com/user-attachments/assets/f3afbe70-7410-494f-8a1d-d3d9f6013c92)
 ![Browsing UML Activity Diagram](https://github.com/user-attachments/assets/2d76e581-6aa0-4c03-8e79-7929cb6c7372)
-[3_1Activity.pdf](https://github.com/user-attachments/files/19115214/3_1Activity.pdf)
+![3 1_Activity](https://github.com/user-attachments/assets/90c0276c-7f74-43ef-b225-1371c27e03b4)
 ## Sequence Diagram
 ![Login Sequence diagram](https://github.com/user-attachments/assets/d18403aa-9cc9-4edd-b67f-0ace1e4fffb1)
 ![Browsing UML Sequence diagram](https://github.com/user-attachments/assets/616f0080-29e5-44fa-a7ba-9c99acf35987)
@@ -20,4 +20,4 @@
 ## State Machine
 ![Login State Machine Diagram](https://github.com/user-attachments/assets/0ec04863-01ad-48d7-9a81-8f8a646614f7)
 ![Browsing UML State Diagram](https://github.com/user-attachments/assets/51851d64-ad23-4804-ac7c-757f98c744d0)
-[3_1StateMachine.pdf](https://github.com/user-attachments/files/19115216/3_1StateMachine.pdf)
+![3 1_State](https://github.com/user-attachments/assets/40d01193-884c-420c-b4d6-f7064438b777)
