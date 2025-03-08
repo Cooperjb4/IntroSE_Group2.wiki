@@ -8,6 +8,7 @@
 ## Use Case Diagram
 ![Use case diagram](https://github.com/user-attachments/assets/e0097388-c553-4d36-8228-ea14dc8684b0)
 ## Class Diagram 
+![UML Class Diagrams E-Commerce](https://github.com/user-attachments/assets/7a2ee788-5c34-40bd-b831-52ced1708156)
 ## Activity Diagram
 ![Activity diagram example](https://github.com/user-attachments/assets/f3afbe70-7410-494f-8a1d-d3d9f6013c92)
 ![Browsing UML Activity Diagram](https://github.com/user-attachments/assets/2d76e581-6aa0-4c03-8e79-7929cb6c7372)
