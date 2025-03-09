@@ -20,6 +20,7 @@ This diagram shows the inheritance of classes and what those classes will be cap
 ![UML Class Diagrams E-Commerce](https://github.com/user-attachments/assets/7a2ee788-5c34-40bd-b831-52ced1708156)
 
 ## Activity Diagram
+This diagram shows the potential outcomes of logging in to our web application. If it is successful, the user's status is saved and can log out. If it fails it displays an error message and it taken back to the login page.  
 ![Activity diagram example](https://github.com/user-attachments/assets/f3afbe70-7410-494f-8a1d-d3d9f6013c92)
 ![Browsing UML Activity Diagram](https://github.com/user-attachments/assets/2d76e581-6aa0-4c03-8e79-7929cb6c7372)
 ![3 1_Activity](https://github.com/user-attachments/assets/90c0276c-7f74-43ef-b225-1371c27e03b4)
@@ -27,6 +28,7 @@ This diagram shows the inheritance of classes and what those classes will be cap
 ![Activity diagram 4 3](https://github.com/user-attachments/assets/f1fe2cc3-e122-414b-ad97-8f5ecc2c521e)
 
 ## Sequence Diagram
+This shows the sequence of a user logging in. The user puts in information that is read by the web app and sent to the backend and checked with the database. The status is then returned after it is checked. If it is correct grant the user access. If it is incorrect display an error message and loop back to login page. 
 ![Login Sequence diagram](https://github.com/user-attachments/assets/d18403aa-9cc9-4edd-b67f-0ace1e4fffb1)
 ![Browsing UML Sequence diagram](https://github.com/user-attachments/assets/616f0080-29e5-44fa-a7ba-9c99acf35987)
 ![3_1Sequence](https://github.com/user-attachments/assets/8da5b691-a116-4cb6-8a11-1b2a0af6e3d1)
@@ -34,6 +36,7 @@ This diagram shows the inheritance of classes and what those classes will be cap
 ![Sequence diagram-2](https://github.com/user-attachments/assets/aed9702b-d75d-483b-a582-85e8ad59f545)
 
 ## State Machine
+This State machine diagram shows the same as the others in states. If the information matches the database. If it returns true the user is granted access. If it returns false it takes the user back to the login page. 
 ![Login State Machine Diagram](https://github.com/user-attachments/assets/0ec04863-01ad-48d7-9a81-8f8a646614f7)
 ![Browsing UML State Diagram](https://github.com/user-attachments/assets/51851d64-ad23-4804-ac7c-757f98c744d0)
 ![3 1_State](https://github.com/user-attachments/assets/40d01193-884c-420c-b4d6-f7064438b777)
