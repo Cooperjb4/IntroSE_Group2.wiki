@@ -4,12 +4,15 @@ This diagram shows how the browser interacts with the controller, view, and serv
 ![Architecture development view diagram](https://github.com/user-attachments/assets/ddedabb7-aa4b-4112-bc0c-7cb22236b329)
 
 ## Component Diagrams
-
+This diagram shows all of the possible page views our user will see. This also shows chains of how the pages will get reached. This dealt with the view component of our architecture diagram. 
 ![View Component Diagram](https://github.com/user-attachments/assets/b4547acb-498b-41ad-ba43-8c02c07f6d06)
+The service component diagram shows how the database will connect all the information to the rest of the web application. It represents the backend side of our program. 
 ![Service Component Diagram](https://github.com/user-attachments/assets/4139138e-8b57-48b2-95bf-53a0e9f3f17b)
+This component handles all of our methods. It shows what users will be able to do and what requests they will be able to make. 
 ![Controller Component](https://github.com/user-attachments/assets/f2659f87-1aa0-4a30-8082-dc56ee92e11a)
 
 ## Use Case Diagram
+
 ![Use case diagram](https://github.com/user-attachments/assets/e0097388-c553-4d36-8228-ea14dc8684b0)
 
 ## Class Diagram 
