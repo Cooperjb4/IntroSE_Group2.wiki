@@ -16,7 +16,7 @@ These diagrams show the permissions and capabilities of different types of users
 ![Use case diagram](https://github.com/user-attachments/assets/e0097388-c553-4d36-8228-ea14dc8684b0)
 
 ## Class Diagram 
-
+This diagram shows the inheritance of classes and what those classes will be capable of. It shows how our classes will be linked to each other and what classes will be used in our web application. 
 ![UML Class Diagrams E-Commerce](https://github.com/user-attachments/assets/7a2ee788-5c34-40bd-b831-52ced1708156)
 
 ## Activity Diagram
