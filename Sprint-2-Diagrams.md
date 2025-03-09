@@ -12,10 +12,11 @@ This component handles all of our methods. It shows what users will be able to d
 ![Controller Component](https://github.com/user-attachments/assets/f2659f87-1aa0-4a30-8082-dc56ee92e11a)
 
 ## Use Case Diagram
-
+These diagrams show the permissions and capabilities of different types of users within the web app. It displays the how only admin will be able to monitor users and how sellers can post products. 
 ![Use case diagram](https://github.com/user-attachments/assets/e0097388-c553-4d36-8228-ea14dc8684b0)
 
 ## Class Diagram 
+
 ![UML Class Diagrams E-Commerce](https://github.com/user-attachments/assets/7a2ee788-5c34-40bd-b831-52ced1708156)
 
 ## Activity Diagram
