@@ -35,3 +35,11 @@ Meeting 6:
 * Continued working on diagrams for user stories.
 * Reviewing/Revising diagrams that have been created thus far.
 
+Meeting 7: 
+* Laying out responsibilities for Sprint 3
+  * Matthew will handle front-end dev
+  * Cooper will fill in gaps in front-end and back-end dev
+  * Tanner, Jada, and Tyra will handle back-end
+* Start setting up/learning Django for back-end development
+* We will be using MySQL for database management
+* We will be using HTML, JS, and CSS for front-end
