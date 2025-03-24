@@ -43,3 +43,9 @@ Meeting 7:
 * Start setting up/learning Django for back-end development
 * We will be using MySQL for database management
 * We will be using HTML, JS, and CSS for front-end
+
+Meeting 8:
+* Front-end has simple graphics
+* Functionality testing for front-end (testing buttons, links, etc.)
+* Setting up Django for backend development
+
