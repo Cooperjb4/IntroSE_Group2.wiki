@@ -48,4 +48,5 @@ Meeting 8:
 * Front-end has simple graphics
 * Functionality testing for front-end (testing buttons, links, etc.)
 * Setting up Django for backend development
+* Splitting up work/tasks for backend dev team
 
