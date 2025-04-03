@@ -53,4 +53,8 @@ Meeting 8:
 Meeting 9:
 * Backend is somewhat functional
 * Frontend has been updated
-
+* Jada: Updating SRS document
+* Cooper: Frontend and working on test plan
+* Tyra: Working on test plan
+* Matthew: Frontend and merging with backend
+* Tanner: Working on test cases
