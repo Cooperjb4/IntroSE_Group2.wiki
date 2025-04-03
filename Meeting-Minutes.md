@@ -50,3 +50,7 @@ Meeting 8:
 * Setting up Django for backend development
 * Splitting up work/tasks for backend dev team
 
+Meeting 9:
+* Backend is somewhat functional
+* Frontend has been updated
+
